@@ -440,7 +440,7 @@
   "signals": [
     {"id": "ATECA_ENG_RADIATOR_FAN_REQ", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Engine radiator fan request"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "100C"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2018 },
+{ "hdr": "7E0", "rax": "7E8", "din": "03", "cmd": {"22": "100C"}, "freq": 30, "dbgfilter": { "to": 2016, "from": 2019 },
   "signals": [
     {"id": "ATECA_PQ35_FUEL_LVL_2", "path": "Fuel", "fmt": { "len": 16, "max": 655.35, "div": 100, "unit": "liters" }, "name": "Fuel tank level", "suggestedMetric": "fuelTankLevel"}
   ]},
