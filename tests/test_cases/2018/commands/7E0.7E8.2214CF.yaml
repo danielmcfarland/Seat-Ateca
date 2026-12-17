@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     ATECA_PQ35_MAIN_INJ_DURATION: 3.84
   response: 7E8056214CF2580
+- expected_values:
+    ATECA_PQ35_MAIN_INJ_DURATION: 0
+  response: 7E8056214CF0000
+- expected_values:
+    ATECA_PQ35_MAIN_INJ_DURATION: 0.2044
+  response: 7E8056214CF01FF
+- expected_values:
+    ATECA_PQ35_MAIN_INJ_DURATION: 0.2048
+  response: 7E8056214CF0200

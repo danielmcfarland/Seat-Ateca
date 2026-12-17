@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     ATECA_PQ35_POST_INJ_2_START: -0.14
   response: 7E8056211F3FFF9
+- expected_values:
+    ATECA_PQ35_POST_INJ_2_START: -41
+  response: 7E8056211F3F7FE
+- expected_values:
+    ATECA_PQ35_POST_INJ_2_START: -30.08
+  response: 7E8056211F3FA20

@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_CLIMATE_REFRIG_P: 15.8
   response: 7B0046226054F
+- expected_values:
+    ATECA_CLIMATE_REFRIG_P: 12.8
+  response: 7B00462260540

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATECA_PQ35_FL_VSS: 128.6
   response: 77905622B1B0506
+- expected_values:
+    ATECA_PQ35_FL_VSS: 102.9
+  response: 77905622B1B0405

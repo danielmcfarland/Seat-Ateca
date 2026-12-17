@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_BAT_SOC: 100
   response: 77A04622A0C64
+- expected_values:
+    ATECA_BAT_SOC: 66
+  response: 77A04622A0C42

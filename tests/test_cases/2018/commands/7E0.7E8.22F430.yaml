@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_WARM_UPS: 46
   response: 7E80462F4302E
+- expected_values:
+    ATECA_WARM_UPS: 255
+  response: 7E80462F430FF

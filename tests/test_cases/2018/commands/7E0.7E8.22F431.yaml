@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     ATECA_CLR_DIST: 4354
   response: 7E80562F4311102
+- expected_values:
+    ATECA_CLR_DIST: 19319
+  response: 7E80562F4314B77
+- expected_values:
+    ATECA_CLR_DIST: 19455
+  response: 7E80562F4314BFF
+- expected_values:
+    ATECA_CLR_DIST: 19456
+  response: 7E80562F4314C00
+- expected_values:
+    ATECA_CLR_DIST: 31555
+  response: 7E80562F4317B43

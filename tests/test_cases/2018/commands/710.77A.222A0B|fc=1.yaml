@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATECA_BAT_T: 47
   response: 77A04622A0B57
+- expected_values:
+    ATECA_BAT_T: 4
+  response: 77A04622A0B2C
+- expected_values:
+    ATECA_BAT_T: 36
+  response: 77A04622A0B4C

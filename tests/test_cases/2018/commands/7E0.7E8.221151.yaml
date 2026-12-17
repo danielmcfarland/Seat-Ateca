@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATECA_MISFIRES__CYL__4: 2304
   response: '7E8056211510900'
+- expected_values:
+    ATECA_MISFIRES__CYL__4: 0
+  response: '7E8056211510000'

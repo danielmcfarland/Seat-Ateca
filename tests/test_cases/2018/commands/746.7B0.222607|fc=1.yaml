@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_CLIMATE_RAD_FAN_CMD_DUTY: 55.2
   response: 7B0046226078A
+- expected_values:
+    ATECA_CLIMATE_RAD_FAN_CMD_DUTY: 45.2
+  response: 7B00462260771
