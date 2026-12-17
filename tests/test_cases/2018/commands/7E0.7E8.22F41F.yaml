@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     ATECA_RUNTM: 14120
   response: 7E80562F41F3728
+- expected_values:
+    ATECA_RUNTM: 255
+  response: 7E80562F41F00FF
+- expected_values:
+    ATECA_RUNTM: 9491
+  response: 7E80562F41F2513

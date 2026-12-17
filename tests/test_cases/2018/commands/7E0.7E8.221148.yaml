@@ -12,3 +12,15 @@ test_cases:
 - expected_values:
     ATECA_PQ35_FUEL_METER: 0.03
   response: '7E8056211480003'
+- expected_values:
+    ATECA_PQ35_FUEL_METER: 8.69
+  response: '7E8056211480365'
+- expected_values:
+    ATECA_PQ35_FUEL_METER: 23.03
+  response: 7E80562114808FF
+- expected_values:
+    ATECA_PQ35_FUEL_METER: 38.4
+  response: 7E8056211480F00
+- expected_values:
+    ATECA_PQ35_FUEL_METER: 53.8
+  response: '7E8056211481504'

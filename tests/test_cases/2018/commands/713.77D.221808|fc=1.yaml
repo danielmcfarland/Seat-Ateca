@@ -8,3 +8,7 @@ test_cases:
     ATECA_HDC_ACTIVE: 0
     ATECA_HDC_INCLINE: 255
   response: 77D0562180801FF
+- expected_values:
+    ATECA_HDC_ACTIVE: 0
+    ATECA_HDC_INCLINE: 8
+  response: 77D056218080508

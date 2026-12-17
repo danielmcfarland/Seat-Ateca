@@ -3,3 +3,9 @@ test_cases:
 - expected_values:
     ATECA_PQ35_OIL_ASH_RESIDUE: 0
   response: 7E80562178C0000
+- expected_values:
+    ATECA_PQ35_OIL_ASH_RESIDUE: 68.2
+  response: 7E80562178C02AA
+- expected_values:
+    ATECA_PQ35_OIL_ASH_RESIDUE: 70.6
+  response: 7E80562178C02C2

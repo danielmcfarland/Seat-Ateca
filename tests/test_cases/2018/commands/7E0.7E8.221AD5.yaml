@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221AD5
+test_cases:
+- expected_values:
+    ATECA_MQB_DPF_INLET_LAMBDA_VALUE: 0.993
+  response: 7E805621AD503E1
+- expected_values:
+    ATECA_MQB_DPF_INLET_LAMBDA_VALUE: 1.103
+  response: 7E805621AD5044F
+- expected_values:
+    ATECA_MQB_DPF_INLET_LAMBDA_VALUE: 2.559
+  response: 7E805621AD509FF
+- expected_values:
+    ATECA_MQB_DPF_INLET_LAMBDA_VALUE: 4.352
+  response: 7E805621AD51100
+- expected_values:
+    ATECA_MQB_DPF_INLET_LAMBDA_VALUE: 32.767
+  response: 7E805621AD57FFF

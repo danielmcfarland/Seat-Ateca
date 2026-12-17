@@ -24,3 +24,27 @@ test_cases:
     ATECA_BDD_ACTIVE: 1
     ATECA_BDD_ODO: 65075
   response: 77D0762180EF000FE33
+- expected_values:
+    ATECA_BDD_ACTIVE: 0
+    ATECA_BDD_ODO: 200000
+  response: 77D0762180E8003D409
+- expected_values:
+    ATECA_BDD_ACTIVE: 0
+    ATECA_BDD_ODO: 200000
+  response: 77D0762180E8003EDBB
+- expected_values:
+    ATECA_BDD_ACTIVE: 0
+    ATECA_BDD_ODO: 200000
+  response: 77D0762180E80040590
+- expected_values:
+    ATECA_BDD_ACTIVE: 0
+    ATECA_BDD_ODO: 200000
+  response: 77D0762180EB003E0FF
+- expected_values:
+    ATECA_BDD_ACTIVE: 0
+    ATECA_BDD_ODO: 200000
+  response: 77D0762180EB003E102
+- expected_values:
+    ATECA_BDD_ACTIVE: 1
+    ATECA_BDD_ODO: 200000
+  response: 77D0762180EF003E0EF

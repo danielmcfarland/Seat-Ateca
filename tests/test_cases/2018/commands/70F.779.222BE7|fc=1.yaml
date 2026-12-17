@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_PQ35_HAL_PWM: 37
   response: 77904622BE725
+- expected_values:
+    ATECA_PQ35_HAL_PWM: 77
+  response: 77904622BE74D

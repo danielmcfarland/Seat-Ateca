@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_CLIMATE_A_C_COMP_SPD: 4700
   response: 7B0046226032F
+- expected_values:
+    ATECA_CLIMATE_A_C_COMP_SPD: 4100
+  response: 7B00462260329

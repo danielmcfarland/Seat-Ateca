@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATECA_AAT: 39
   response: 77E04621014B2
+- expected_values:
+    ATECA_AAT: -3
+  response: 77E046210145E
+- expected_values:
+    ATECA_AAT: 21
+  response: 77E046210148E

@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     ATECA_MEAN_INJ_QUANTITY: 192.97
   response: 7E8056211394B61
+- expected_values:
+    ATECA_MEAN_INJ_QUANTITY: 0
+  response: '7E8056211390000'
+- expected_values:
+    ATECA_MEAN_INJ_QUANTITY: 5.11
+  response: 7E80562113901FF
+- expected_values:
+    ATECA_MEAN_INJ_QUANTITY: 61.64
+  response: '7E8056211391814'

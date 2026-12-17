@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATECA_PQ35_HAL_V: 7.1
   response: 77905622BE94700
+- expected_values:
+    ATECA_PQ35_HAL_V: 10.6
+  response: 77905622BE96A00

@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     ATECA_PQ35_SRV_REGEN_STAT: 255
   response: 7E80562115CFF2E
+- expected_values:
+    ATECA_PQ35_SRV_REGEN_STAT: 0
+  response: 7E80462115C00
+- expected_values:
+    ATECA_PQ35_SRV_REGEN_STAT: 128
+  response: 7E80462115C80

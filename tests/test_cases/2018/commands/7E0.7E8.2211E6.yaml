@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     ATECA_MQB_DPF_EXH_VOL: 333.7
   response: 7E8056211E60D09
+- expected_values:
+    ATECA_MQB_DPF_EXH_VOL: 51.1
+  response: 7E8056211E601FF
+- expected_values:
+    ATECA_MQB_DPF_EXH_VOL: 674.1
+  response: 7E8056211E61A55

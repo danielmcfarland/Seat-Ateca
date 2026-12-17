@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     ATECA_PQ35_SELECTED_GEAR: 13
   response: 7E8056215AA0D0D
+- expected_values:
+    ATECA_PQ35_SELECTED_GEAR: 0
+  response: 7E8056215AA0000
+- expected_values:
+    ATECA_PQ35_SELECTED_GEAR: 0
+  response: 7E8056215AA0022
