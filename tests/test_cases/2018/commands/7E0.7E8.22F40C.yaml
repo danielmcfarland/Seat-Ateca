@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F40C
+test_cases:
+- expected_values:
+    ATECA_RPM: 0
+  response: 7E80562F40C0000
+- expected_values:
+    ATECA_RPM: 1329.5
+  response: 7E80562F40C14C6
+- expected_values:
+    ATECA_RPM: 1515
+  response: 7E80562F40C17AC
+- expected_values:
+    ATECA_RPM: 2012.5
+  response: 7E80562F40C1F72

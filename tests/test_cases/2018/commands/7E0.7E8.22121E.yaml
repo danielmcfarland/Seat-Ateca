@@ -9,3 +9,12 @@ test_cases:
 - expected_values:
     ATECA_SPEC_VALUE_RAIL_P: 3153800
   response: 7E80562121E7B32
+- expected_values:
+    ATECA_SPEC_VALUE_RAIL_P: 581900
+  response: 7E80562121E16BB
+- expected_values:
+    ATECA_SPEC_VALUE_RAIL_P: 2057400
+  response: 7E80562121E505E
+- expected_values:
+    ATECA_SPEC_VALUE_RAIL_P: 2565300
+  response: 7E80562121E6435
