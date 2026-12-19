@@ -1,0 +1,8 @@
+command_id: 714.77E.222203
+test_cases:
+- expected_values:
+    ATECA_ODO_CLUSTER: 170067
+  response: 77E06622203029853
+- expected_values:
+    ATECA_ODO_CLUSTER: 0
+  response: 77E06622203000000
