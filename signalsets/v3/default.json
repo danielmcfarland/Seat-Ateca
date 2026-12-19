@@ -152,6 +152,17 @@
     {"id": "ATECA_MQB_BAT_TOT_CHG", "path": "Battery", "fmt": {           "len": 32, "max": 429496729.5, "div": 10, "unit": "ampereHours" }, "name": "Battery total charge"},
     {"id": "ATECA_MQB_BAT_TOT_DIS", "path": "Battery", "fmt": {"bix": 32, "len": 32, "max": 429496729.5, "div": 10, "unit": "ampereHours" }, "name": "Battery total discharge"}
   ]},
+{ "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "2AB6"}, "freq": 5,
+  "signals": [
+    {"id": "ATECA_RANGE_TOTAL_RAW", "path": "Trips", "fmt": {           "len": 16, "max": 2045, "nullmax": 2045, "unit": "scalar" }, "name": "Total range, in the cluster's unit"},
+    {"id": "ATECA_RANGE_PRI_RAW",   "path": "Trips", "fmt": {"bix": 16, "len": 16, "max": 2045, "nullmax": 2045, "unit": "scalar" }, "name": "Primary drive range, in the cluster's unit"},
+    {"id": "ATECA_RANGE_SEC_RAW",   "path": "Trips", "fmt": {"bix": 32, "len": 16, "max": 2045, "nullmax": 2045, "unit": "scalar" }, "name": "Secondary drive range, in the cluster's unit"},
+    {"id": "ATECA_RANGE_UNIT", "path": "Trips", "name": "Range distance unit", "fmt": {"bix": 55, "len": 1, "map": {
+          "0": { "description": "Kilometers", "value": "KM" },
+          "1": { "description": "Miles",      "value": "MI" }
+        }}
+    }
+  ]},
 { "hdr": "710", "rax": "77A", "fcm1": true, "dbg": true, "cmd": {"22": "4F00"}, "freq": 1,
   "signals": [
     {"id": "ATECA_GEN_V_ACT", "path": "Battery", "fmt": { "len": 8, "max": 36.1, "div": 10, "add": 10.6, "unit": "volts" }, "name": "Generator voltage, actual"}
@@ -269,7 +280,7 @@
   "signals": [
     {"id": "ATECA_OIL_WEAR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Oil thermal wear"}
   ]},
-{ "hdr": "714", "rax": "77E", "din": "03", "dbg": true, "cmd": {"22": "2294"}, "freq": 30,
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "2294"}, "freq": 30,
   "signals": [
     {"id": "ATECA_DTE", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance to empty", "suggestedMetric": "fuelRange"}
   ]},
