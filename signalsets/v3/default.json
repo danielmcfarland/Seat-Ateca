@@ -284,7 +284,7 @@
   "signals": [
     {"id": "ATECA_OIL_WEAR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Oil thermal wear"}
   ]},
-{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "2292"}, "freq": 30,
+{ "hdr": "714", "rax": "77E", "cmd": {"22": "2292"}, "freq": 30, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
     {"id": "ATECA_RANGE_2292", "path": "Trips", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometers" }, "name": "Range (cluster)", "suggestedMetric": "fuelRange"}
   ]},
