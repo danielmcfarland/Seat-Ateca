@@ -292,6 +292,18 @@
   "signals": [
     {"id": "ATECA_ODO_MILEAGE_HR", "path": "Trips", "fmt": { "len": 32, "max": 4294967, "div": 1000, "unit": "kilometers" }, "name": "Odometer, mileage, HR", "suggestedMetric": "odometer"}
   ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "22D4"}, "freq": 60,
+  "signals": [
+    {"id": "ATECA_REFUEL_QTY", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "liters" }, "name": "Refuel quantity"}
+  ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "263F"}, "freq": 60,
+  "signals": [
+    {"id": "ATECA_ADBLUE_RANGE", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "AdBlue range"}
+  ]},
+{ "hdr": "714", "rax": "77E", "dbg": true, "cmd": {"22": "2A30"}, "freq": 30,
+  "signals": [
+    {"id": "ATECA_AVG_SPEED_REFUEL", "path": "Trips", "fmt": { "len": 8, "max": 255, "unit": "kilometersPerHour" }, "name": "Average speed since refuel"}
+  ]},
 { "hdr": "715", "rax": "77F", "fcm1": true, "cmd": {"22": "2353"}, "freq": 1, "dbgfilter": { "to": 2016, "years": [2020], "from": 2022 },
   "signals": [
     {"id": "ATECA_CRASH_FRONT", "path": "Stats", "fmt": { "len": 8, "max": 100, "unit": "scalar" }, "name": "Crashes, front"}
