@@ -1,0 +1,8 @@
+command_id: 714.77E.222292
+test_cases:
+- expected_values:
+    ATECA_RANGE_2292: 311
+  response: 77E056222920C26
+- expected_values:
+    ATECA_RANGE_2292: 0
+  response: 77E056222920000
