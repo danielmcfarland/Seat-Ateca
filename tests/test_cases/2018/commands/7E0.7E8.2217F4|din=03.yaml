@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2217F4|din=03
+test_cases:
+- expected_values:
+    ATECA_LOW_P_EGR_CLOSING: 59.289551
+  response: 7E8056217F40D07
+- expected_values:
+    ATECA_LOW_P_EGR_CLOSING: 64.343262
+  response: 7E8056217F40B69
+- expected_values:
+    ATECA_LOW_P_EGR_CLOSING: 74.157715
+  response: 7E8056217F40845
+- expected_values:
+    ATECA_LOW_P_EGR_CLOSING: 100
+  response: 7E8056217F40000

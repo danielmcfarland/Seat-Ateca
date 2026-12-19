@@ -9,3 +9,15 @@ test_cases:
 - expected_values:
     ATECA_HIGH_FUEL_P_CONTROL_DEVIATION: -100
   response: 7E80562121FFFFF
+- expected_values:
+    ATECA_HIGH_FUEL_P_CONTROL_DEVIATION: -41600
+  response: 7E80562121FFE60
+- expected_values:
+    ATECA_HIGH_FUEL_P_CONTROL_DEVIATION: -1300
+  response: 7E80562121FFFF3
+- expected_values:
+    ATECA_HIGH_FUEL_P_CONTROL_DEVIATION: 8500
+  response: 7E80562121F0055
+- expected_values:
+    ATECA_HIGH_FUEL_P_CONTROL_DEVIATION: 262100
+  response: 7E80562121F0A3D

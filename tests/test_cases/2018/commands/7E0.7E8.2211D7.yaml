@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.2211D7
+test_cases:
+- expected_values:
+    ATECA_HIGH_FUEL_P_CMD: 3.2865
+  response: 7E8056211D719AD
+- expected_values:
+    ATECA_HIGH_FUEL_P_CMD: 4.887
+  response: 7E8056211D7262E
+- expected_values:
+    ATECA_HIGH_FUEL_P_CMD: 8.741
+  response: 7E8056211D7444A
+- expected_values:
+    ATECA_HIGH_FUEL_P_CMD: 10.7035
+  response: 7E8056211D7539F

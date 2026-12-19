@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22F44A
+test_cases:
+- expected_values:
+    ATECA_ACCEL_PEDAL_POS_2: 14.901961
+  response: 7E80462F44A26
+- expected_values:
+    ATECA_ACCEL_PEDAL_POS_2: 26.666667
+  response: 7E80462F44A44
+- expected_values:
+    ATECA_ACCEL_PEDAL_POS_2: 37.254902
+  response: 7E80462F44A5F
+- expected_values:
+    ATECA_ACCEL_PEDAL_POS_2: 51.372549
+  response: 7E80462F44A83

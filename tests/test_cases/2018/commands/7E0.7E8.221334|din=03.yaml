@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221334|din=03
+test_cases:
+- expected_values:
+    ATECA_HIGH_P_EGR_ACTUATOR: -19.18
+  response: 7E805621334F882
+- expected_values:
+    ATECA_HIGH_P_EGR_ACTUATOR: -12.18
+  response: 7E805621334FB3E
+- expected_values:
+    ATECA_HIGH_P_EGR_ACTUATOR: -9.19
+  response: 7E805621334FC69
+- expected_values:
+    ATECA_HIGH_P_EGR_ACTUATOR: 0
+  response: 7E8056213340000

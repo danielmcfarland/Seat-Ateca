@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.221A6C|din=03
+test_cases:
+- expected_values:
+    ATECA_REDUCING_AGENT_TANK_ACT: 13.052
+  response: 7E805621A6C197E
+- expected_values:
+    ATECA_REDUCING_AGENT_TANK_ACT: 13.152
+  response: 7E805621A6C19B0
+- expected_values:
+    ATECA_REDUCING_AGENT_TANK_ACT: 13.168
+  response: 7E805621A6C19B8
+- expected_values:
+    ATECA_REDUCING_AGENT_TANK_ACT: 13.23
+  response: 7E805621A6C19D7
