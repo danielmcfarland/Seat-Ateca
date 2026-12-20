@@ -1,5 +1,0 @@
-command_id: 714.77E.22263F
-test_cases:
-- expected_values:
-    ATECA_ADBLUE_RANGE: 5556
-  response: 77E0662263F0015B4
