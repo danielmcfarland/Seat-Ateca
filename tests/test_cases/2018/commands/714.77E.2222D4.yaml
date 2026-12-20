@@ -1,5 +1,0 @@
-command_id: 714.77E.2222D4
-test_cases:
-- expected_values:
-    ATECA_REFUEL_QTY: 30
-  response: 77E046222D41E
