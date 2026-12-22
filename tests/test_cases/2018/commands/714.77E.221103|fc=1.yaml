@@ -1,0 +1,14 @@
+command_id: 714.77E.221103|fc=1
+test_cases:
+- expected_values:
+    ATECA_RANGE: 137
+  response: |-
+    77E101162110300440043
+    77E2100470089008B
+    77E2275300089AAAAAA
+- expected_values:
+    ATECA_RANGE: 258
+  response: |-
+    77E101162110300430042
+    77E2100460102010575
+    77E22300102AAAAAA
